@@ -1,0 +1,5 @@
+<map id="View::Render" name="View::Render">
+<area shape="rect" id="Node000001" title="Отрисовать все примитивы документа." alt="" coords="5,5,112,31"/>
+<area shape="rect" id="Node000002" href="$classDocument.html#addf615bbdd50be0c2fad332e6394fd41" title="Получить все примитивы документа." alt="" coords="160,5,304,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,15,146,15,146,21,112,21"/>
+</map>

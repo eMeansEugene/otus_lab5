@@ -1,0 +1,5 @@
+<map id="Renderer::DrawPoint" name="Renderer::DrawPoint">
+<area shape="rect" id="Node000001" title="Нарисовать точку." alt="" coords="151,5,307,31"/>
+<area shape="rect" id="Node000002" href="$classPoint.html#a440c39ed38a64e78eab28003e0d8fc60" title="Нарисовать примитив через рендерер." alt="" coords="5,5,103,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,21,103,21,103,15,137,15"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Line" name="Line">
+<area shape="rect" id="Node000001" title="Графический примитив — отрезок между двумя точками." alt="" coords="13,139,87,224"/>
+<area shape="rect" id="Node000002" href="$classShape.html" title="Базовый класс для всех графических примитивов." alt="" coords="5,5,95,91"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="53,104,53,138,47,138,47,104"/>
+</map>

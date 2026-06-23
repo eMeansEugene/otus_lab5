@@ -1,0 +1,9 @@
+<map id="Shape" name="Shape">
+<area shape="rect" id="Node000001" title="Базовый класс для всех графических примитивов." alt="" coords="97,5,187,91"/>
+<area shape="rect" id="Node000002" href="$classCircle.html" title="Графический примитив — окружность, заданная центром и радиусом." alt="" coords="5,139,81,224"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,103,77,140,73,137,100,100"/>
+<area shape="rect" id="Node000003" href="$classLine.html" title="Графический примитив — отрезок между двумя точками." alt="" coords="105,139,179,224"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="145,104,145,138,139,138,139,104"/>
+<area shape="rect" id="Node000004" href="$classPoint.html" title="Графический примитив — точка в 2D&#45;пространстве." alt="" coords="203,139,276,224"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="183,100,211,137,206,140,179,103"/>
+</map>

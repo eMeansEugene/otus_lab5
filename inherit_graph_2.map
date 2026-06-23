@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classRenderer.html" title="Абстрактный рендерер — низкоуровневый холст для отрисовки примитивов." alt="" coords="5,5,87,31"/>
+<area shape="rect" id="Node000001" href="$classConsoleRenderer.html" title="Рендерер, выводящий примитивы в стандартный поток вывода." alt="" coords="135,5,268,31"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="100,15,134,15,134,21,100,21"/>
+</map>

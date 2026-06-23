@@ -1,0 +1,21 @@
+<map id="interfaces/renderer.h" name="interfaces/renderer.h">
+<area shape="rect" id="Node000001" title="Абстрактный интерфейс рендерера" alt="" coords="511,5,668,31"/>
+<area shape="rect" id="Node000002" href="$shape_8h.html" title="Абстрактный графический примитив" alt="" coords="305,79,423,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="541,37,401,81,400,76,539,32"/>
+<area shape="rect" id="Node000006" href="$view_8h.html" title="Вьювер документа" alt="" coords="253,225,352,251"/>
+<area shape="poly" id="edge10_Node000001_Node000006" title=" " alt="" coords="596,44,598,74,595,110,586,147,566,179,551,190,529,200,473,216,353,235,352,229,472,211,528,195,548,186,562,176,581,145,590,110,592,74,590,44"/>
+<area shape="rect" id="Node000009" href="$console__renderer_8h.html" title="Консольная реализация рендерера" alt="" coords="627,79,807,104"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="623,35,698,76,695,81,621,40"/>
+<area shape="rect" id="Node000003" href="$circle_8h.html" title="Примитив «Окружность»" alt="" coords="5,152,120,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="303,110,112,154,111,149,302,104"/>
+<area shape="rect" id="Node000004" href="$document_8h.html" title="Модель документа векторного редактора" alt="" coords="144,152,288,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="329,112,241,154,239,149,327,107"/>
+<area shape="rect" id="Node000007" href="$line_8h.html" title="Примитив «Отрезок»" alt="" coords="313,152,415,177"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="367,118,367,152,361,152,361,118"/>
+<area shape="rect" id="Node000008" href="$point_8h.html" title="Примитив «Точка»" alt="" coords="440,152,552,177"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="398,108,476,149,473,154,396,113"/>
+<area shape="rect" id="Node000005" href="$controller_8h.html" title="Контроллер MVC." alt="" coords="178,299,339,324"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="226,190,258,298,253,299,221,192"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="242,184,290,223,287,227,239,188"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="290,264,268,300,264,297,286,261"/>
+</map>

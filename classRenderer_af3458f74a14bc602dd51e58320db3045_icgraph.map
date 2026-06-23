@@ -1,0 +1,5 @@
+<map id="Renderer::DrawCircle" name="Renderer::DrawCircle">
+<area shape="rect" id="Node000001" title="Нарисовать окружность." alt="" coords="155,5,315,31"/>
+<area shape="rect" id="Node000002" href="$classCircle.html#a45d47ff4e0eb5c642fd25525aea23643" title="Нарисовать примитив через рендерер." alt="" coords="5,5,107,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="141,21,107,21,107,15,141,15"/>
+</map>

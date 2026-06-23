@@ -1,0 +1,17 @@
+<map id="view/view.h" name="view/view.h">
+<area shape="rect" id="Node000001" title="Вьювер документа" alt="" coords="21,5,119,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="39,152,117,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,31,79,138,74,138,68,31"/>
+<area shape="rect" id="Node000003" href="$renderer_8h.html" title="Абстрактный интерфейс рендерера" alt="" coords="5,225,175,251"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="64,32,48,59,32,95,23,136,24,157,30,176,44,198,62,215,59,219,40,201,25,178,19,157,18,136,27,94,43,56,60,29"/>
+<area shape="rect" id="Node000004" href="$document_8h.html" title="Модель документа векторного редактора" alt="" coords="108,79,264,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="90,28,157,69,154,74,87,33"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="170,106,109,147,106,142,167,102"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="239,152,298,177"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="201,102,246,141,243,145,198,106"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="323,152,385,177"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="214,102,315,144,313,149,212,106"/>
+<area shape="rect" id="Node000007" href="$shape_8h.html" title="Абстрактный графический примитив" alt="" coords="141,152,215,177"/>
+<area shape="poly" id="edge7_Node000004_Node000007" title=" " alt="" coords="187,105,183,139,178,138,182,104"/>
+<area shape="poly" id="edge8_Node000007_Node000003" title=" " alt="" coords="166,179,117,219,113,214,162,175"/>
+</map>

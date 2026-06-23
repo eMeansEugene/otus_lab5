@@ -1,0 +1,5 @@
+<map id="Renderer::DrawLine" name="Renderer::DrawLine">
+<area shape="rect" id="Node000001" title="Нарисовать отрезок." alt="" coords="144,5,295,31"/>
+<area shape="rect" id="Node000002" href="$classLine.html#a752c022b77f43e47a94c19caafe7ba4c" title="Нарисовать примитив через рендерер." alt="" coords="5,5,96,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,21,96,21,96,15,130,15"/>
+</map>

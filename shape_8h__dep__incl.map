@@ -1,0 +1,16 @@
+<map id="model/shape.h" name="model/shape.h">
+<area shape="rect" id="Node000001" title="Абстрактный графический примитив" alt="" coords="230,5,349,31"/>
+<area shape="rect" id="Node000002" href="$circle_8h.html" title="Примитив «Окружность»" alt="" coords="5,79,120,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="241,37,100,81,99,76,239,32"/>
+<area shape="rect" id="Node000003" href="$document_8h.html" title="Модель документа векторного редактора" alt="" coords="144,79,288,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="269,42,230,80,226,77,266,38"/>
+<area shape="rect" id="Node000006" href="$line_8h.html" title="Примитив «Отрезок»" alt="" coords="313,79,415,104"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="313,38,354,77,350,80,309,42"/>
+<area shape="rect" id="Node000007" href="$point_8h.html" title="Примитив «Точка»" alt="" coords="440,79,552,104"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="336,33,463,76,462,81,335,38"/>
+<area shape="rect" id="Node000004" href="$controller_8h.html" title="Контроллер MVC." alt="" coords="134,225,295,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="209,118,200,152,199,172,202,192,212,224,207,226,197,193,194,172,195,152,204,116"/>
+<area shape="rect" id="Node000005" href="$view_8h.html" title="Вьювер документа" alt="" coords="209,152,308,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="232,114,254,151,249,153,228,117"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="246,191,224,227,220,224,242,188"/>
+</map>

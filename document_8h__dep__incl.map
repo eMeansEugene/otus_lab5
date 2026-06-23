@@ -1,0 +1,8 @@
+<map id="model/document.h" name="model/document.h">
+<area shape="rect" id="Node000001" title="Модель документа векторного редактора" alt="" coords="14,5,158,31"/>
+<area shape="rect" id="Node000002" href="$controller_8h.html" title="Контроллер MVC." alt="" coords="5,152,167,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="80,44,71,79,71,99,74,119,84,151,79,153,68,120,65,99,66,78,75,43"/>
+<area shape="rect" id="Node000003" href="$view_8h.html" title="Вьювер документа" alt="" coords="81,79,179,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="103,41,125,77,121,80,98,44"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="118,117,95,153,91,150,113,114"/>
+</map>

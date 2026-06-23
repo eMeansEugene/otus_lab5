@@ -1,0 +1,22 @@
+<map id="controller/controller.h" name="controller/controller.h">
+<area shape="rect" id="Node000001" title="Контроллер MVC." alt="" coords="102,5,263,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,225,83,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,33,93,51,75,64,61,80,46,112,39,148,39,182,42,211,37,212,34,183,34,147,41,111,56,77,72,60,91,47,131,28"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="343,225,401,251"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="200,29,260,78,296,113,329,150,349,181,364,211,359,214,344,184,325,154,292,116,256,82,196,33"/>
+<area shape="rect" id="Node000004" href="$document_8h.html" title="Модель документа векторного редактора" alt="" coords="158,152,314,177"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="190,30,230,138,225,140,185,32"/>
+<area shape="rect" id="Node000008" href="$view_8h.html" title="Вьювер документа" alt="" coords="70,79,181,104"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="175,33,145,70,141,66,171,29"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="206,180,89,223,87,218,204,175"/>
+<area shape="poly" id="edge5_Node000004_Node000003" title=" " alt="" coords="259,175,339,217,337,221,257,180"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="255,225,318,251"/>
+<area shape="poly" id="edge6_Node000004_Node000005" title=" " alt="" coords="247,176,273,213,268,216,242,179"/>
+<area shape="rect" id="Node000006" href="$shape_8h.html" title="Абстрактный графический примитив" alt="" coords="158,225,231,251"/>
+<area shape="poly" id="edge7_Node000004_Node000006" title=" " alt="" coords="231,179,211,215,206,212,227,176"/>
+<area shape="rect" id="Node000007" href="$renderer_8h.html" title="Абстрактный интерфейс рендерера" alt="" coords="73,299,242,324"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="191,252,172,288,167,285,186,250"/>
+<area shape="poly" id="edge10_Node000008_Node000002" title=" " alt="" coords="121,106,60,215,55,212,116,103"/>
+<area shape="poly" id="edge12_Node000008_Node000004" title=" " alt="" coords="145,102,208,142,205,147,142,106"/>
+<area shape="poly" id="edge11_Node000008_Node000007" title=" " alt="" coords="129,104,149,250,155,285,150,286,144,251,124,105"/>
+</map>
